@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { ArrowDownRight } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "../ui/BrandIcons";
+import { GithubIcon, HashnodeIcon, LinkedinIcon } from "../ui/BrandIcons";
 import { bio } from "../../data/bio";
 import { Button } from "../ui/Button";
 import { fadeUp, stagger } from "../../lib/motion";
@@ -137,6 +137,15 @@ export function Hero() {
               aria-label="LinkedIn"
             >
               <LinkedinIcon size={20} />
+            </a>
+            <a
+              href={bio.hashnode}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-lg p-2.5 text-muted hover:bg-surface-2 hover:text-fg"
+              aria-label="Hashnode"
+            >
+              <HashnodeIcon size={20} />
             </a>
           </motion.div>
         </div>

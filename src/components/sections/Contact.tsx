@@ -2,7 +2,7 @@ import { useRef, useState, type FormEvent } from "react";
 import emailjs from "@emailjs/browser";
 import { motion, useReducedMotion } from "motion/react";
 import { Mail, Send } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "../ui/BrandIcons";
+import { GithubIcon, HashnodeIcon, LinkedinIcon } from "../ui/BrandIcons";
 import { bio } from "../../data/bio";
 import { Button } from "../ui/Button";
 import { fadeUp, stagger } from "../../lib/motion";
@@ -92,6 +92,15 @@ export function Contact() {
             >
               <LinkedinIcon size={18} className="text-accent" />
               LinkedIn
+            </a>
+            <a
+              href={bio.hashnode}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-3 text-sm text-muted transition hover:text-accent"
+            >
+              <HashnodeIcon size={18} className="text-accent" />
+              Hashnode
             </a>
           </div>
         </motion.div>

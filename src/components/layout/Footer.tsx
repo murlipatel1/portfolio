@@ -1,4 +1,4 @@
-import { GithubIcon, LinkedinIcon } from "../ui/BrandIcons";
+import { GithubIcon, HashnodeIcon, LinkedinIcon } from "../ui/BrandIcons";
 import { Mail } from "lucide-react";
 import { bio } from "../../data/bio";
 
@@ -36,6 +36,15 @@ export function Footer() {
             aria-label="LinkedIn"
           >
             <LinkedinIcon size={18} />
+          </a>
+          <a
+            href={bio.hashnode}
+            target="_blank"
+            rel="noreferrer"
+            className="text-muted hover:text-accent"
+            aria-label="Hashnode"
+          >
+            <HashnodeIcon size={18} />
           </a>
         </div>
       </div>
